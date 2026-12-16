@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音热歌配剪"
+  short_description: "从近期抖音热歌中按画面和口播选曲，对齐关键镜头并混音"
+  default_prompt: "用 $douyin-hot-bgm 为这段视频选一首近期抖音热歌，按画面和口播剪辑，保留重要原声，不生成音乐。"
