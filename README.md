@@ -2,15 +2,19 @@
 
 一个给 Codex 用的短视频配乐技能。剪片时，它会先看画面、听原声，再从近期抖音热门音乐中挑一首适合的录音，按关键动作和口播安排音乐的进出。**默认不生成音乐。**
 
-[下载安装包](./douyin-hot-bgm.zip) · [查看选曲规则](./douyin-hot-bgm/SKILL.md) · [查看卡点与混音方法](./douyin-hot-bgm/references/edit.md)
+## 安装方法
 
-## 安装
+复制下面这句话，直接发给 Codex 即可。
 
-下载 `douyin-hot-bgm.zip`，把压缩包交给 Codex，告诉它“请将这个 Skill 安装到我的个人技能目录”。也可以手动解压，将整个 `douyin-hot-bgm` 文件夹放进 `$CODEX_HOME/skills/`，未设置 `CODEX_HOME` 时使用 `~/.codex/skills/`。
+```text
+帮我安装「抖音热歌配剪」这个 Skill，链接是 https://github.com/hetzerlin-web/douyin-hot-bgm/tree/main/douyin-hot-bgm
+```
 
-安装后应能找到 `skills/douyin-hot-bgm/SKILL.md`。打开新对话，输入 `$douyin-hot-bgm` 试用。
+如果仓库设为私有，Codex 使用的 GitHub 账号需要有仓库读取权限。
 
 ## 使用示例
+
+安装完成后，下一条消息就可以这样说。
 
 > 用 $douyin-hot-bgm 把这组旅行素材剪成 22 秒。第 8 秒推门看到雪山，第 14 秒继续口播，片尾留两秒风声。歌你来定。
 
@@ -33,3 +37,5 @@ python -B -m unittest discover -s tests -v
 ```
 
 测试在临时目录中运行。找不到 FFmpeg 时，混音测试会跳过。
+
+[查看选曲规则](./douyin-hot-bgm/SKILL.md) · [查看卡点与混音方法](./douyin-hot-bgm/references/edit.md) · [下载 ZIP 备份](./douyin-hot-bgm.zip)
