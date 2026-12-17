@@ -10,8 +10,6 @@
 帮我安装「抖音热歌配剪」这个 Skill，链接是 https://github.com/hetzerlin-web/douyin-hot-bgm/tree/main/douyin-hot-bgm
 ```
 
-如果仓库设为私有，Codex 使用的 GitHub 账号需要有仓库读取权限。
-
 ## 使用示例
 
 安装完成后，下一条消息就可以这样说。
